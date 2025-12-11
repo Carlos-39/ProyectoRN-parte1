@@ -82,7 +82,7 @@ Construir un modelo de red neuronal capaz de **predecir la calificación de una 
    ```bash
    pip install tensorflow keras scikit-learn pandas matplotlib seaborn ydata-profiling
 
-2. **Ejecuta el notebook**
+3. **Ejecuta el notebook**
    ```bash
    jupyter notebook ProyectoRN.ipynb
 
